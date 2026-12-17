@@ -62,7 +62,7 @@
       },
       {
         "type": "remote",
-        "tag": "Domestic_IPs",
+        "tag": "Domestic IPs",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Domestic_IPs.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Domestic_IPs.srs",
@@ -152,7 +152,7 @@
       },
       {
         "type": "remote",
-        "tag": "Netease_Music",
+        "tag": "Netease Music",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Netease_Music.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Netease_Music.srs",
@@ -161,7 +161,7 @@
       },
       {
         "type": "remote",
-        "tag": "Tencent_Video",
+        "tag": "Tencent Video",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Tencent_Video.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Tencent_Video.srs",
@@ -197,7 +197,7 @@
       },
       {
         "type": "remote",
-        "tag": "Abema_TV",
+        "tag": "Abema TV",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Abema_TV.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Abema_TV.srs",
@@ -215,7 +215,7 @@
       },
       {
         "type": "remote",
-        "tag": "Apple_Music",
+        "tag": "Apple Music",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_Music.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Apple_Music.srs",
@@ -224,7 +224,7 @@
       },
       {
         "type": "remote",
-        "tag": "Apple_News",
+        "tag": "Apple News",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_News.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Apple_News.srs",
@@ -233,7 +233,7 @@
       },
       {
         "type": "remote",
-        "tag": "Apple_TV",
+        "tag": "Apple TV",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_TV.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Apple_TV.srs",
@@ -251,7 +251,7 @@
       },
       {
         "type": "remote",
-        "tag": "BBC_iPlayer",
+        "tag": "BBC iPlayer",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/BBC_iPlayer.srs",
         "initial_path": "/etc/prism/geodata/rulesets/BBC_iPlayer.srs",
@@ -269,7 +269,7 @@
       },
       {
         "type": "remote",
-        "tag": "Discovery_Plus",
+        "tag": "Discovery Plus",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Discovery_Plus.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Discovery_Plus.srs",
@@ -278,7 +278,7 @@
       },
       {
         "type": "remote",
-        "tag": "Disney_Plus",
+        "tag": "Disney Plus",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Disney_Plus.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Disney_Plus.srs",
@@ -305,7 +305,7 @@
       },
       {
         "type": "remote",
-        "tag": "F1_TV",
+        "tag": "F1 TV",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/F1_TV.srs",
         "initial_path": "/etc/prism/geodata/rulesets/F1_TV.srs",
@@ -314,7 +314,7 @@
       },
       {
         "type": "remote",
-        "tag": "Fox_Now",
+        "tag": "Fox Now",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Fox_Now.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Fox_Now.srs",
@@ -323,7 +323,7 @@
       },
       {
         "type": "remote",
-        "tag": "Fox",
+        "tag": "Fox+",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Fox.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Fox.srs",
@@ -332,7 +332,7 @@
       },
       {
         "type": "remote",
-        "tag": "Hulu_Japan",
+        "tag": "Hulu Japan",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Hulu_Japan.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Hulu_Japan.srs",
@@ -386,7 +386,7 @@
       },
       {
         "type": "remote",
-        "tag": "Line_TV",
+        "tag": "Line TV",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Line_TV.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Line_TV.srs",
@@ -395,7 +395,7 @@
       },
       {
         "type": "remote",
-        "tag": "myTV_SUPER",
+        "tag": "myTV SUPER",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/myTV_SUPER.srs",
         "initial_path": "/etc/prism/geodata/rulesets/myTV_SUPER.srs",
@@ -530,7 +530,7 @@
       },
       {
         "type": "remote",
-        "tag": "AI_Suite",
+        "tag": "AI Suite",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/AI_Suite.srs",
         "initial_path": "/etc/prism/geodata/rulesets/AI_Suite.srs",
@@ -548,7 +548,7 @@
       },
       {
         "type": "remote",
-        "tag": "Apple_Push",
+        "tag": "Apple Push",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_Push.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Apple_Push.srs",
@@ -557,7 +557,7 @@
       },
       {
         "type": "remote",
-        "tag": "Google_FCM",
+        "tag": "Google FCM",
         "format": "binary",
         "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Google_FCM.srs",
         "initial_path": "/etc/prism/geodata/rulesets/Google_FCM.srs",
