@@ -69,6 +69,7 @@ jobs:
             ! -name dist ! -name .git ! -name .github -exec rm -rf {} +
           rm -rf .github
           cp -a dist/. .
+          rm -rf dist
           git add -- '*.srs' '*.json' SHA256SUMS.txt manifest.json
           if git diff --cached --quiet; then
             echo "no content change, skip publish"
