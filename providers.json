@@ -1,0 +1,322 @@
+[
+  {
+    "tag": "Bing",
+    "name": "Bing",
+    "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Bing/Bing.yaml"
+  },
+  {
+    "tag": "OneDrive",
+    "name": "OneDrive",
+    "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OneDrive/OneDrive.yaml"
+  },
+  {
+    "tag": "AdBlock",
+    "name": "AdBlock",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/AdBlock.yaml"
+  },
+  {
+    "tag": "Special",
+    "name": "Special",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Special.yaml"
+  },
+  {
+    "tag": "PROXY",
+    "name": "PROXY",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Proxy.yaml"
+  },
+  {
+    "tag": "Domestic",
+    "name": "Domestic",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Domestic.yaml"
+  },
+  {
+    "tag": "Domestic_IPs",
+    "name": "Domestic IPs",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Domestic%20IPs.yaml"
+  },
+  {
+    "tag": "LAN",
+    "name": "LAN",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/LAN.yaml"
+  },
+  {
+    "tag": "Netflix",
+    "name": "Netflix",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Netflix.yaml"
+  },
+  {
+    "tag": "Spotify",
+    "name": "Spotify",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Spotify.yaml"
+  },
+  {
+    "tag": "YouTube",
+    "name": "YouTube",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/YouTube.yaml"
+  },
+  {
+    "tag": "Max",
+    "name": "Max",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Max.yaml"
+  },
+  {
+    "tag": "Bilibili",
+    "name": "Bilibili",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Bilibili.yaml"
+  },
+  {
+    "tag": "IQ",
+    "name": "IQ",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/IQ.yaml"
+  },
+  {
+    "tag": "IQIYI",
+    "name": "IQIYI",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/IQIYI.yaml"
+  },
+  {
+    "tag": "Letv",
+    "name": "Letv",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Letv.yaml"
+  },
+  {
+    "tag": "Netease_Music",
+    "name": "Netease Music",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Netease%20Music.yaml"
+  },
+  {
+    "tag": "Tencent_Video",
+    "name": "Tencent Video",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Tencent%20Video.yaml"
+  },
+  {
+    "tag": "Youku",
+    "name": "Youku",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Youku.yaml"
+  },
+  {
+    "tag": "WeTV",
+    "name": "WeTV",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/WeTV.yaml"
+  },
+  {
+    "tag": "ABC",
+    "name": "ABC",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/ABC.yaml"
+  },
+  {
+    "tag": "Abema_TV",
+    "name": "Abema TV",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Abema%20TV.yaml"
+  },
+  {
+    "tag": "Amazon",
+    "name": "Amazon",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Amazon.yaml"
+  },
+  {
+    "tag": "Apple_Music",
+    "name": "Apple Music",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Apple%20Music.yaml"
+  },
+  {
+    "tag": "Apple_News",
+    "name": "Apple News",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Apple%20News.yaml"
+  },
+  {
+    "tag": "Apple_TV",
+    "name": "Apple TV",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Apple%20TV.yaml"
+  },
+  {
+    "tag": "Bahamut",
+    "name": "Bahamut",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Bahamut.yaml"
+  },
+  {
+    "tag": "BBC_iPlayer",
+    "name": "BBC iPlayer",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/BBC%20iPlayer.yaml"
+  },
+  {
+    "tag": "DAZN",
+    "name": "DAZN",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/DAZN.yaml"
+  },
+  {
+    "tag": "Discovery_Plus",
+    "name": "Discovery Plus",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Discovery%20Plus.yaml"
+  },
+  {
+    "tag": "Disney_Plus",
+    "name": "Disney Plus",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Disney%20Plus.yaml"
+  },
+  {
+    "tag": "DMM",
+    "name": "DMM",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/DMM.yaml"
+  },
+  {
+    "tag": "encoreTVB",
+    "name": "encoreTVB",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/encoreTVB.yaml"
+  },
+  {
+    "tag": "F1_TV",
+    "name": "F1 TV",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/F1%20TV.yaml"
+  },
+  {
+    "tag": "Fox_Now",
+    "name": "Fox Now",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Fox%20Now.yaml"
+  },
+  {
+    "tag": "Fox",
+    "name": "Fox+",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Fox%2B.yaml"
+  },
+  {
+    "tag": "Hulu_Japan",
+    "name": "Hulu Japan",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Hulu%20Japan.yaml"
+  },
+  {
+    "tag": "Hulu",
+    "name": "Hulu",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Hulu.yaml"
+  },
+  {
+    "tag": "Japonx",
+    "name": "Japonx",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Japonx.yaml"
+  },
+  {
+    "tag": "JOOX",
+    "name": "JOOX",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/JOOX.yaml"
+  },
+  {
+    "tag": "KKBOX",
+    "name": "KKBOX",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/KKBOX.yaml"
+  },
+  {
+    "tag": "KKTV",
+    "name": "KKTV",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/KKTV.yaml"
+  },
+  {
+    "tag": "Line_TV",
+    "name": "Line TV",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Line%20TV.yaml"
+  },
+  {
+    "tag": "myTV_SUPER",
+    "name": "myTV SUPER",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/myTV%20SUPER.yaml"
+  },
+  {
+    "tag": "Niconico",
+    "name": "Niconico",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Niconico.yaml"
+  },
+  {
+    "tag": "Pandora",
+    "name": "Pandora",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Pandora.yaml"
+  },
+  {
+    "tag": "PBS",
+    "name": "PBS",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/PBS.yaml"
+  },
+  {
+    "tag": "Pornhub",
+    "name": "Pornhub",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Pornhub.yaml"
+  },
+  {
+    "tag": "Soundcloud",
+    "name": "Soundcloud",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/Soundcloud.yaml"
+  },
+  {
+    "tag": "ViuTV",
+    "name": "ViuTV",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Media/ViuTV.yaml"
+  },
+  {
+    "tag": "Telegram",
+    "name": "Telegram",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Telegram.yaml"
+  },
+  {
+    "tag": "Crypto",
+    "name": "Crypto",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Crypto.yaml"
+  },
+  {
+    "tag": "Discord",
+    "name": "Discord",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Discord.yaml"
+  },
+  {
+    "tag": "Steam",
+    "name": "Steam",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Steam.yaml"
+  },
+  {
+    "tag": "TikTok",
+    "name": "TikTok",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/TikTok.yaml"
+  },
+  {
+    "tag": "Speedtest",
+    "name": "Speedtest",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Speedtest.yaml"
+  },
+  {
+    "tag": "PayPal",
+    "name": "PayPal",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/PayPal.yaml"
+  },
+  {
+    "tag": "Microsoft",
+    "name": "Microsoft",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Microsoft.yaml"
+  },
+  {
+    "tag": "AI_Suite",
+    "name": "AI Suite",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/AI%20Suite.yaml"
+  },
+  {
+    "tag": "Apple",
+    "name": "Apple",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Apple.yaml"
+  },
+  {
+    "tag": "Apple_Push",
+    "name": "Apple Push",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Apple%20Push.yaml"
+  },
+  {
+    "tag": "Google_FCM",
+    "name": "Google FCM",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Google%20FCM.yaml"
+  },
+  {
+    "tag": "Scholar",
+    "name": "Scholar",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Scholar.yaml"
+  },
+  {
+    "tag": "miHoYo",
+    "name": "miHoYo",
+    "url": "https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/miHoYo.yaml"
+  }
+]

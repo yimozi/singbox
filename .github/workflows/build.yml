@@ -1,0 +1,79 @@
+name: Build sing-box rule-sets
+
+on:
+  schedule:
+    - cron: '0 0 * * *'          # UTC 00:00 = 北京时间 08:00
+  workflow_dispatch:
+  push:
+    paths:
+      - 'providers.json'
+      - 'convert.py'
+      - '.github/workflows/build.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-rulesets
+  cancel-in-progress: false
+
+env:
+  SINGBOX_VERSION: v1.14.8       # 与光猫核心 1.14.8 对齐
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install sing-box compiler
+        run: |
+          set -e
+          mkdir -p bin
+          curl -fsSL -o /tmp/sing-box.tar.gz \
+            "https://github.com/SagerNet/sing-box/releases/download/${SINGBOX_VERSION}/sing-box-${SINGBOX_VERSION#v}-linux-amd64.tar.gz"
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          cp "/tmp/sing-box-${SINGBOX_VERSION#v}-linux-amd64/sing-box" bin/sing-box
+          chmod +x bin/sing-box
+          bin/sing-box version
+
+      - name: Seed previous outputs as fallback
+        run: |
+          set -e
+          mkdir -p dist
+          if git ls-remote --exit-code --heads origin rule-set >/dev/null 2>&1; then
+            git fetch origin rule-set:refs/remotes/origin/rule-set
+            git archive origin/rule-set | tar -x -C dist
+            echo "seeded $(ls dist/*.srs 2>/dev/null | wc -l) previous rule-sets"
+          else
+            echo "rule-set branch not found, cold start"
+          fi
+
+      - name: Convert and compile
+        run: python3 convert.py --sing-box ./bin/sing-box --out dist --verify
+
+      - name: Publish to rule-set branch
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan rule-set-publish
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          find . -maxdepth 1 -mindepth 1 \
+            ! -name dist ! -name .git ! -name .github -exec rm -rf {} +
+          rm -rf .github
+          cp -a dist/. .
+          git add -- '*.srs' '*.json' SHA256SUMS.txt manifest.json
+          if git diff --cached --quiet; then
+            echo "no content change, skip publish"
+            exit 0
+          fi
+          git commit -m "rulesets: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push --force origin HEAD:rule-set
+          echo "published $(ls *.srs | wc -l) rule-sets"

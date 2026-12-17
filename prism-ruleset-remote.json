@@ -1,0 +1,587 @@
+{
+  "http_clients": [
+    {
+      "tag": "rs-dl"
+    }
+  ],
+  "route": {
+    "rule_set": [
+      {
+        "type": "remote",
+        "tag": "Bing",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Bing.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Bing.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "OneDrive",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/OneDrive.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/OneDrive.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "AdBlock",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/AdBlock.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/AdBlock.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Special",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Special.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Special.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "PROXY",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/PROXY.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/PROXY.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Domestic",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Domestic.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Domestic.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Domestic_IPs",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Domestic_IPs.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Domestic_IPs.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "LAN",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/LAN.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/LAN.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Netflix",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Netflix.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Netflix.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Spotify",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Spotify.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Spotify.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "YouTube",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/YouTube.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/YouTube.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Max",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Max.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Max.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Bilibili",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Bilibili.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Bilibili.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "IQ",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/IQ.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/IQ.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "IQIYI",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/IQIYI.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/IQIYI.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Letv",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Letv.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Letv.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Netease_Music",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Netease_Music.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Netease_Music.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Tencent_Video",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Tencent_Video.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Tencent_Video.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Youku",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Youku.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Youku.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "WeTV",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/WeTV.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/WeTV.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "ABC",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/ABC.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/ABC.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Abema_TV",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Abema_TV.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Abema_TV.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Amazon",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Amazon.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Amazon.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple_Music",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_Music.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Apple_Music.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple_News",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_News.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Apple_News.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple_TV",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_TV.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Apple_TV.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Bahamut",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Bahamut.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Bahamut.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "BBC_iPlayer",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/BBC_iPlayer.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/BBC_iPlayer.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "DAZN",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/DAZN.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/DAZN.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Discovery_Plus",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Discovery_Plus.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Discovery_Plus.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Disney_Plus",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Disney_Plus.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Disney_Plus.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "DMM",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/DMM.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/DMM.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "encoreTVB",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/encoreTVB.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/encoreTVB.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "F1_TV",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/F1_TV.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/F1_TV.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Fox_Now",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Fox_Now.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Fox_Now.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Fox",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Fox.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Fox.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Hulu_Japan",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Hulu_Japan.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Hulu_Japan.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Hulu",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Hulu.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Hulu.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Japonx",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Japonx.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Japonx.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "JOOX",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/JOOX.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/JOOX.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "KKBOX",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/KKBOX.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/KKBOX.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "KKTV",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/KKTV.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/KKTV.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Line_TV",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Line_TV.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Line_TV.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "myTV_SUPER",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/myTV_SUPER.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/myTV_SUPER.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Niconico",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Niconico.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Niconico.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Pandora",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Pandora.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Pandora.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "PBS",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/PBS.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/PBS.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Pornhub",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Pornhub.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Pornhub.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Soundcloud",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Soundcloud.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Soundcloud.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "ViuTV",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/ViuTV.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/ViuTV.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Telegram",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Telegram.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Telegram.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Crypto",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Crypto.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Crypto.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Discord",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Discord.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Discord.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Steam",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Steam.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Steam.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "TikTok",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/TikTok.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/TikTok.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Speedtest",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Speedtest.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Speedtest.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "PayPal",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/PayPal.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/PayPal.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Microsoft",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Microsoft.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Microsoft.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "AI_Suite",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/AI_Suite.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/AI_Suite.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Apple.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple_Push",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Apple_Push.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Apple_Push.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Google_FCM",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Google_FCM.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Google_FCM.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "Scholar",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/Scholar.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/Scholar.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      },
+      {
+        "type": "remote",
+        "tag": "miHoYo",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/yimozi/singbox@rule-set/miHoYo.srs",
+        "initial_path": "/etc/prism/geodata/rulesets/miHoYo.srs",
+        "http_client": "rs-dl",
+        "update_interval": "7d"
+      }
+    ]
+  }
+}
