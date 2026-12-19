@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "joox.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.tencent.ibg.joox",
+        "com.tencent.ibg.jooxtv"
+      ]
+    }
+  ]
+}

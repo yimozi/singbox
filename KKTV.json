@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kktv-theater.kk.stream"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "kktv.com.tw",
+        "kktv.me"
+      ]
+    },
+    {
+      "process_name": [
+        "com.kktv.kktv"
+      ]
+    }
+  ]
+}
