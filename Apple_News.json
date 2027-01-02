@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "apple.comscoreresearch.com",
+        "apple.news"
+      ]
+    },
+    {
+      "domain": [
+        "gspe1-ssl.ls.apple.com"
+      ]
+    }
+  ]
+}

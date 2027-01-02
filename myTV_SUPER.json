@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "mytvsuper.com",
+        "tvb.com"
+      ]
+    },
+    {
+      "domain": [
+        "rthklive2-lh.akamaihd.net"
+      ]
+    }
+  ]
+}

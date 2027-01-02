@@ -1,0 +1,30 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "authorization.go.com",
+        "disney.content.edge.bamgrid.com",
+        "disney.playback.edge.bamgrid.com",
+        "login.disney.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "cdn.registerdisney.go.com",
+        "disney-plus.net",
+        "disney.api.edge.bamgrid.com",
+        "disney.connections.edge.bamgrid.com",
+        "disneynow.com",
+        "disneyplus.com",
+        "disneystreaming.com",
+        "dssott.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.disney.disneyplus"
+      ]
+    }
+  ]
+}

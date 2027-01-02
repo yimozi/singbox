@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "wetv.vip",
+        "wetvinfo.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.tencent.qqlivei18n"
+      ]
+    }
+  ]
+}

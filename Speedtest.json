@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "fast.com",
+        "speed.cloudflare.com",
+        "ooklaserver.net",
+        "speedtest.co",
+        "speedtest.net",
+        "speedtestcustom.com"
+      ]
+    },
+    {
+      "domain": [
+        "speed.dler.io"
+      ]
+    }
+  ]
+}

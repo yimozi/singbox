@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "acg.tv",
+        "acgvideo.com",
+        "b23.tv",
+        "biliapi.com",
+        "biliapi.net",
+        "bilibili.com",
+        "bilibili.tv",
+        "bilivideo.com",
+        "hdslb.com"
+      ]
+    },
+    {
+      "domain": [
+        "upos-hz-mirrorakam.akamaized.net"
+      ]
+    },
+    {
+      "process_name": [
+        "com.bilibili.app.blue",
+        "com.bilibili.app.in",
+        "com.bilibili.comic",
+        "com.bilibili.comic.intl",
+        "tv.danmaku.bili",
+        "tv.danmaku.bilibilihd"
+      ]
+    }
+  ]
+}

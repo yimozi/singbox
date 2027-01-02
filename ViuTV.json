@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "nowe.com",
+        "viu.com",
+        "viu.now.com",
+        "viu.tv"
+      ]
+    },
+    {
+      "process_name": [
+        "com.hktve.viutv"
+      ]
+    }
+  ]
+}
